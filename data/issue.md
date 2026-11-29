@@ -1,5 +1,7 @@
 ## New postings
-- [Stripe: Software Engineer](https://stripe.com/jobs/search?gh_jid=8421452)
+- [Coinbase: Senior Product Designer](https://www.coinbase.com/careers/positions/8407169?gh_jid=8407169)
 ## Removed postings
-- [Stripe: Software Engineer, Core Technology](https://stripe.com/jobs/search?gh_jid=8411988)
-- [Stripe: Software Engineer, Data Warehouse Analytics](https://stripe.com/jobs/search?gh_jid=8411927)
+- [Brex: Director, Marketing Operations](https://www.brex.com/careers/8895333002?gh_jid=8895333002)
+- [Brex: Director, Marketing Operations](https://www.brex.com/careers/8882037002?gh_jid=8882037002)
+- [Brex: Director, Marketing Operations](https://www.brex.com/careers/8895350002?gh_jid=8895350002)
+- [Brex: Director, Marketing Operations](https://www.brex.com/careers/8895340002?gh_jid=8895340002)
