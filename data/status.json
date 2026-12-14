@@ -1,20 +1,20 @@
 {
-  "run_time": "2026-12-13T04:19:56.120946+00:00",
+  "run_time": "2026-12-14T03:44:15.708033+00:00",
   "first_run_date": "2026-11-25",
-  "days_with_success": 16,
-  "open": 2733,
-  "new_today": 2,
-  "removed_today": 2,
+  "days_with_success": 17,
+  "open": 2726,
+  "new_today": 4,
+  "removed_today": 11,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 732
+      "count": 730
     },
     {
       "name": "brex",
       "ok": true,
-      "count": 285
+      "count": 288
     },
     {
       "name": "ramp",
@@ -24,7 +24,7 @@
     {
       "name": "robinhood",
       "ok": true,
-      "count": 188
+      "count": 181
     },
     {
       "name": "coinbase",
@@ -39,7 +39,7 @@
     {
       "name": "chime",
       "ok": true,
-      "count": 74
+      "count": 75
     },
     {
       "name": "sofi",
@@ -74,12 +74,12 @@
     {
       "name": "point72",
       "ok": true,
-      "count": 199
+      "count": 198
     },
     {
       "name": "flowtraders",
       "ok": true,
-      "count": 43
+      "count": 42
     },
     {
       "name": "icapitalnetwork",
