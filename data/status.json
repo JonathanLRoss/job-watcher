@@ -1,20 +1,20 @@
 {
-  "run_time": "2026-12-23T18:57:12.946736+00:00",
+  "run_time": "2026-12-24T18:41:05.643662+00:00",
   "first_run_date": "2026-11-25",
-  "days_with_success": 26,
-  "open": 2680,
-  "new_today": 29,
-  "removed_today": 53,
+  "days_with_success": 27,
+  "open": 2681,
+  "new_today": 25,
+  "removed_today": 26,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 726
+      "count": 724
     },
     {
       "name": "brex",
       "ok": true,
-      "count": 280
+      "count": 282
     },
     {
       "name": "ramp",
@@ -24,32 +24,32 @@
     {
       "name": "robinhood",
       "ok": true,
-      "count": 216
+      "count": 218
     },
     {
       "name": "coinbase",
       "ok": true,
-      "count": 218
+      "count": 214
     },
     {
       "name": "affirm",
       "ok": true,
-      "count": 203
+      "count": 202
     },
     {
       "name": "chime",
       "ok": true,
-      "count": 74
+      "count": 75
     },
     {
       "name": "sofi",
       "ok": true,
-      "count": 72
+      "count": 70
     },
     {
       "name": "betterment",
       "ok": true,
-      "count": 15
+      "count": 14
     },
     {
       "name": "clearstreet",
@@ -69,12 +69,12 @@
     {
       "name": "janestreet",
       "ok": true,
-      "count": 213
+      "count": 212
     },
     {
       "name": "point72",
       "ok": true,
-      "count": 195
+      "count": 202
     },
     {
       "name": "flowtraders",
@@ -84,7 +84,7 @@
     {
       "name": "icapitalnetwork",
       "ok": true,
-      "count": 214
+      "count": 213
     },
     {
       "name": "a16z",
@@ -94,7 +94,7 @@
     {
       "name": "financialtechnologypartners",
       "ok": true,
-      "count": 23
+      "count": 24
     }
   ]
 }
