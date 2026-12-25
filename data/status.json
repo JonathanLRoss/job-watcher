@@ -1,20 +1,20 @@
 {
-  "run_time": "2026-12-24T18:41:05.643662+00:00",
+  "run_time": "2026-12-25T18:40:18.546141+00:00",
   "first_run_date": "2026-11-25",
-  "days_with_success": 27,
-  "open": 2681,
-  "new_today": 25,
-  "removed_today": 26,
+  "days_with_success": 28,
+  "open": 2679,
+  "new_today": 1,
+  "removed_today": 3,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 724
+      "count": 721
     },
     {
       "name": "brex",
       "ok": true,
-      "count": 282
+      "count": 283
     },
     {
       "name": "ramp",
