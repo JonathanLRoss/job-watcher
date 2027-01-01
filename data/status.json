@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-31T19:46:55.766828+00:00",
+  "run_time": "2027-01-01T19:45:35.726833+00:00",
   "first_run_date": "2026-11-25",
-  "days_with_success": 34,
-  "open": 2663,
-  "new_today": 2,
-  "removed_today": 5,
+  "days_with_success": 35,
+  "open": 2648,
+  "new_today": 0,
+  "removed_today": 17,
   "sources": [
     {
       "name": "stripe",
@@ -24,7 +24,7 @@
     {
       "name": "robinhood",
       "ok": true,
-      "count": 215
+      "count": 201
     },
     {
       "name": "coinbase",
@@ -79,7 +79,7 @@
     {
       "name": "flowtraders",
       "ok": true,
-      "count": 42
+      "count": 41
     },
     {
       "name": "icapitalnetwork",
